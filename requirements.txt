@@ -1,0 +1,5 @@
+flet
+flet-camera
+flet-geolocator
+flet-permission-handler
+certifi

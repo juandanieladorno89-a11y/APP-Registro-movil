@@ -1,0 +1,13 @@
+# Base de datos y fotos de prueba
+registro_tecnico.db
+fotos_reportes/
+
+# Entorno virtual
+.venv/
+
+# Compilación
+build/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
